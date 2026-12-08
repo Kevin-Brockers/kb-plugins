@@ -1,0 +1,9 @@
+{
+  "name": "kb-snakemake",
+  "description": "Hooks, agents and skills for development reproducible workflows in snakemake",
+  "version": "0.1.0",
+  "author": {
+    "name": "Kevin-Brockers"
+  },
+  "license": "MIT"
+}

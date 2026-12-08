@@ -17,6 +17,12 @@
       "description": "Python project conventions (uv, ruff, pytest, CI, releases) and a check skill",
       "source": "./plugins/kb-python",
       "category": "development"
+    },
+    {
+      "name": "kb-snakemake",
+      "description": "skills for snakemake",
+      "source": "./plugins/kb-snakemake",
+      "category": "snakemake_workflow_development"
     }
   ]
 }
